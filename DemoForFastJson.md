@@ -34,7 +34,7 @@ cd /home/sxz/Documents/pcode/
 #mkdir project_name
 mkdir fastjson
 # clone project to be mined,and names meta
-cd rxjava
+cd fastjson
 git clone https://github.com/alibaba/fastjson.git meta
 ```
 ### command_line
