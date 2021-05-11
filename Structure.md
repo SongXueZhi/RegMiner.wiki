@@ -8,7 +8,7 @@
 - **miner**: algorithm core module
 - **pre compile**: pre-compiled module
 ## ProjectSelect
-![project select](../RegMiner.wiki/images/Project_select.png)
+![project select](./RegMiner.wiki/images/Project_select.png)
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Figure o2.project_select module hierarchy
 
